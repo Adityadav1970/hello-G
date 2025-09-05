@@ -1,2 +1,3 @@
 # hello-G
-My First HelloG
+This is My First HelloG
+Update README with greeting
